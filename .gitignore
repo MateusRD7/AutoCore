@@ -1,0 +1,5 @@
+.opencode/*
+!.opencode/agents/
+!.opencode/agents/**
+/backend/node_modules
+/frontend/node_modules
